@@ -1,0 +1,18 @@
+
+[
+  {
+    "question": "What is the main topic of the uploaded document?",
+    "reference": "Write the correct answer based on the uploaded document.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question": "What important information is explained in the document?",
+    "reference": "Write a verified answer based on the uploaded document.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question": "What procedures are described in the document?",
+    "reference": "Write the correct procedure from the uploaded document.",
+    "relevant_chunk_ids": []
+  }
+]
